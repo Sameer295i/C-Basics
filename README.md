@@ -1,3 +1,3 @@
 # C-Basics
 
-This is a basic c Programming project in which there are some small games which can be played with computer as a Opponent.
+These are some basic c Programming project in which there are some interesting games which can be played with computer as a Opponent.
